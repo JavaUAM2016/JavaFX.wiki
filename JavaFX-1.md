@@ -98,11 +98,16 @@ Aquí está una captura de pantalla de la ventana que se abre como resultado de 
 
 ###Adding a Scene
 
-The previous JavaFX examples only open a window, but nothing is displayed inside this window. To display something inside the JavaFX application window you must add a Scene to the Stage object. This is done inside the start() method.
+Los ejemplos anteriores JavaFX sólo abre una ventana, pero nada se muestran dentro de esta ventana. Para mostrar algo dentro de la ventana de aplicación JavaFX debe agregar una escenario (**Scene**) al objeto Stage. Esto se realiza en el interior del método start ().
 
-All components to be displayed inside a JavaFX application must be located inside a scene. The names for "stage" and "scene" are inspired by a theater. A stage can display multiple scenes, just like in a theater play. Similarly, a computer game could have a menu scene, a game scene, a game over scene, a high score scene etc.
+Todos los componentes que se muestran dentro de una aplicación JavaFX debe estar ubicado dentro de una escena. Los nombres de "stage" y "Scene" (Escenario y escena) se inspiran en un teatro. 
 
-Here is an example of how to add a Scene object to the Stage along with a simple Label:
+Un Stafe puede mostrar varias *scenes*, al igual que en una obra de teatro. Del mismo modo, un juego de ordenador podría tener una escena de menú, una escena de juego, un juego sobre la escena, una escena de alto puntaje etc.
+
+![](http://tutorials.jenkov.com/images/java-javafx/javafx-overview-1.png)
+
+
+continuando con nuestro ejemplo :computer: 
 
 ```java
 package mx.edu.uam.demo.javafx.ejemplo1;
