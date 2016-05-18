@@ -8,7 +8,7 @@ El objeto de imagen representa la imagen que se muestra el control ImageView.
 Aquí es un ejemplo de JavaFX ImageView de instancias:
 
 ```java
-entrada = new FileInputStream FileInputStream ( "resources / images / iconmonstr-casa-6-48.png");
+entrada = new FileInputStream FileInputStream ( "resources/images/duke.jpg");
 image image = nueva imagen (entrada);
 ImageView ImageView imageView = nuevo (imagen);
 ```
@@ -25,5 +25,42 @@ Para hacer el ImageViewl visible debe añadirlo al escenario gráfico. Esto sign
 
 Este es un ejemplo que se conecta un ImageView JavaFX al escenario gráfico anidando dentro de un componente de diseño HBox:
 
+```java
+package mx.edu.uam.demo.javafx.ejemplo.cotroles;
 
+import javafx.application.Application;
+import javafx.scene.Scene;
+import javafx.scene.control.Button;
+import javafx.scene.image.Image;
+import javafx.scene.image.ImageView;
+import javafx.scene.layout.HBox;
+import javafx.stage.Stage;
+
+import java.io.FileInputStream;
+
+public class ImageViewExperiments extends Application  {
+
+
+    @Override
+    public void start(Stage primaryStage) throws Exception {
+        primaryStage.setTitle("ImageView Experiment 1");
+
+        FileInputStream input = new FileInputStream("resources/images/duke.jpg");
+        Image image = new Image(input);
+        ImageView imageView = new ImageView(image);
+
+        HBox hbox = new HBox(imageView);
+
+        Scene scene = new Scene(hbox, 200, 100);
+        primaryStage.setScene(scene);
+        primaryStage.show();
+
+    }
+
+    public static void main(String[] args) {
+        Application.launch(args);
+    }
+
+}
+```
 
