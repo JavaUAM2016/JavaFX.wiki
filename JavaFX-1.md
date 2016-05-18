@@ -42,19 +42,26 @@ public class MyFxApp extends Application {
 }
 ```
 
-The start() method takes a single parameter of the type Stage . The stage is where all the visual parts of the JavaFX application are displayed. The Stage object is created for you by the JavaFX runtime.
+El método start () toma un único parámetro de tipo ***Stage***. El *stage* es donde se muestran todas las partes visuales de una aplicación JavaFX. El objeto Stage, se crea automáticamente en tiempo de ejecución de JavaFX.
 
-The example above sets a title on the stage object and then calls show() on it. That will make the JavaFX application visible in a window with the title visible in the top bar of the window.
+El ejemplo anterior establece un título en el *stage* luego llama al metodo show(). 
 
-If you do not call show() on the stage object, nothing is visible. No window is opened. In case your JavaFX application does not become visible when launched, check if you have remembered to call the Stage show() method from inside start() .
+Eso hará que la aplicación JavaFX haga visible en una ventana con el título visible en la barra superior de la ventana.
+
+Si usted no llama show () en el objeto *stage*, no sera visible. no se abre ninguna ventana. En caso de que su aplicación JavaFX no se hace visible cuando se inicia.
 
 ![](http://tutorials.jenkov.com/images/java-javafx/your-first-javafx-application-1.png)
 
 ###Adding a main() Method
 
-You can actually launch a JavaFX application without a main() method. But, if you want to pass command line parameters to the application you need to add a main() method. In general I prefer to add a main() method because it makes it more explicit which code launches the application.
+En realidad se puede iniciar una aplicación JavaFX sin un método main(). 
 
-Here is the example from above with a main() method added:
+Pero, si quieres pasar parámetros de línea de comandos de la aplicación es necesario añadir un método main (). 
+
+En general es preferible añadir un método main (), ya que hace que sea más explícito que el main lanza la aplicación.
+
+
+Ejemplo:
 
 ```java
 package mx.edu.uam.demo.javafx.ejemplo1;
@@ -79,15 +86,15 @@ public class MyFxApp extends Application {
 }
 ```
 
-As you can see, the main() method calls the static launch() method with the command line parameters. The launch() method is a static method located in the Application class. This method launches the JavaFX runtime and your JavaFX application.
+Como se puede ver, el método main () llama al [método estático](http://link) main con los parámetros de línea de comandos. El método main() es un método estático se encuentra en la clase Application. Este método pone en marcha el motor de ejecución de JavaFX JavaFX y su aplicación.
 
-The launch() method will detect from which class it is called, so you don't have to tell it explicitly what class to launch.
+El método main() detecta a partir del cual la clase se le llama, por lo que no tiene que decirle explícitamente lo que la clase para poner en marcha.
 
-That is really all it takes to create a JavaFX application. It is quite simple, isn't it? Now you are ready to start playing around with JavaFX !
+Eso es realmente todo lo que se necesita para crear una aplicación JavaFX. Es bastante simple, ¿verdad? Ahora ya está listo para empezar a jugar con JavaFX!
 
-Here is a screenshot of the window being opened as a result of running the above JavaFX application:
+Aquí está una captura de pantalla de la ventana que se abre como resultado de la ejecución de la citada solicitud de JavaFX:
 
-A JavaFX application window. 
+
 
 ###Adding a Scene
 
