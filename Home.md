@@ -1,7 +1,9 @@
 #Welcome to the JavaFX wiki!
 ###Que es JAVA FX?
 
-JavaFX es un conjunto de herramientas GUI para Java (GUI es la abreviatura de Interfaz Gráfica de Usuario). JavaFX hace que sea más fácil crear aplicaciones de escritorio y juegos en Java.
+JavaFX es un conjunto de herramientas GUI para Java 
+
+JavaFX hace que sea más fácil crear aplicaciones de escritorio y juegos en Java.
 
 Algunas aplicaciones son más fáciles de crear como aplicaciones de escritorio que como aplicaciones web. 
 
