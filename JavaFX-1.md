@@ -96,18 +96,25 @@ Aquí está una captura de pantalla de la ventana que se abre como resultado de 
 
 
 
-###Adding a Scene
+###Agregando un escenario
 
 Los ejemplos anteriores JavaFX sólo abre una ventana, pero nada se muestran dentro de esta ventana. Para mostrar algo dentro de la ventana de aplicación JavaFX debe agregar una escenario (**Scene**) al objeto Stage. Esto se realiza en el interior del método start ().
 
 Todos los componentes que se muestran dentro de una aplicación JavaFX debe estar ubicado dentro de una escena. Los nombres de "stage" y "Scene" (Escenario y escena) se inspiran en un teatro. 
 
-Un Stafe puede mostrar varias *scenes*, al igual que en una obra de teatro. Del mismo modo, un juego de ordenador podría tener una escena de menú, una escena de juego, un juego sobre la escena, una escena de alto puntaje etc.
+###Escena
+
+Un Stage puede mostrar varias *scenes*, al igual que en una obra de teatro. Del mismo modo, un juego de ordenador podría tener una escena de menú, una escena de juego, un juego sobre la escena, una escena de alto puntaje etc.
+
+###Escenografia
+
+Todos los componentes visuales (controles, diseños, etc.) deben estar conectados a una escena a visualizar, y esa escena deben estar unidos a un escenario para toda la escena para ser visible. 
+
+El gráfico de objetos total de todos los controles, diseños, etc. conectados a una escena se llama el escenario gráfico.
 
 ![](http://tutorials.jenkov.com/images/java-javafx/javafx-overview-1.png)
 
-
-continuando con nuestro ejemplo :computer: 
+Vamos a continuar con nuestro ejemplo :computer: 
 
 ```java
 package mx.edu.uam.demo.javafx.ejemplo1;
@@ -136,14 +143,22 @@ public class MyFxApp extends Application {
 }
 ```
 
-Three lines have been added to this example. First a Label object is created. Then a Scene object is created, passing the Label as parameter along with two parameters representing the width and height of the scene.
 
-The first parameter of the Scene constructor is the root element of the scene graph. The scene graph is a graph like object structure containing all the visual components to be displayed in the JavaFX application - for instance GUI components.
+Tres líneas de codigo se han añadido a este ejemplo. 
 
-The width and height parameters sets the width and height of the JavaFX window when it opened, but the window can be resized by the user.
+En primer lugar se crea un objeto Label. A continuación, se crea un objeto de la **scene **, pasando la etiqueta como parámetro junto con dos parámetros que representan la anchura y la altura de la escena.
 
-Here is how the opened window looks with the Scene and Label added:
+El primer parámetro del constructor de escena es el elemento raíz del escenario gráfico.
 
-A JavaFX application window with a Scene set.
+El escenario gráfico es un gráfico como estructura de objetos que contiene todos los componentes visuales que se mostrará en la aplicación JavaFX - por ejemplo, los componentes de la GUI.
+
+Los parámetros de anchura y altura define la anchura y la altura de la ventana JavaFX cuando abrió, pero la ventana puede cambiar el tamaño por el usuario.
+
+Aquí está el aspecto de la ventana que se abre con la escena y la etiqueta ha añadido:
+
+Una ventana de la aplicación JavaFX con una escena fija.
 
 ![](http://tutorials.jenkov.com/images/java-javafx/your-first-javafx-application-2.png)
+
+
+Fin :end: 
