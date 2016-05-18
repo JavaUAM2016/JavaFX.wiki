@@ -13,7 +13,10 @@ He sido escéptico de JavaFX históricamente. ¿Por qué Java necesita otro conj
 
 Sin embargo, las cosas han cambiado. JavaFX Es más moderno, lo que le permite diseñar GUI mediante archivos de formato (XML) y el estilo de ellos con CSS, al igual que estamos acostumbrados con aplicaciones web. JavaFX también integra gráficos 2D + 3D, gráficos, audio, vídeo y aplicaciones Web integradas en un solo conjunto de herramientas de interfaz gráfica de usuario coherente.
 
-Con todo, hay que decir que JavaFX es un paso en la dirección correcta para Java en el escritorio. Hay un esfuerzo de la comunidad para obtener JavaFX para funcionar en dispositivos móviles también. Esperemos que tengan éxito con eso!!
+Con todo, hay que decir que JavaFX es un paso en la dirección correcta para Java en el escritorio. Hay un esfuerzo de la comunidad para obtener JavaFX para funcionar en dispositivos móviles también[si te interesa el proyecto](http://gluonhq.com)
+
+Esperemos que tengan éxito con eso!!
+
 
 ###Características JavaFX
 
