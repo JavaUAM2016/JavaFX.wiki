@@ -1,4 +1,14 @@
-##La clase de aplicaciones JavaFX
+##Clonar el repositorio
+
+Si quieres correr los ejemplos en tu equipo, clona este repositorio, analiza el codigo a la par que lees esta wiki, corre los ejemplos y haz  los cambios que desees
+
+![](https://snag.gy/k1tQxu.jpg)
+
+Debe quedarte de la siguiente forma
+
+![](https://snag.gy/k1tQxu.jpg)
+
+###La clase de aplicaciones JavaFX
 
 Una aplicación JavaFX necesita una clase que lo lance primero. 
 
