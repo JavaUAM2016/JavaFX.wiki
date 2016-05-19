@@ -8,6 +8,15 @@ Debe quedarte de la siguiente forma
 
 ![](https://snag.gy/2IaTQH.jpg)
 
+
+Lo abrimos con Netbeans
+
+![](https://snag.gy/xED1aF.jpg)
+
+Listo!!
+
+![](https://snag.gy/7CuQ0b.jpg)
+
 ###La clase de aplicaciones JavaFX
 
 Una aplicación JavaFX necesita una clase que lo lance primero. 
