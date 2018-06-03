@@ -1,4 +1,4 @@
-##Creación de un ImageView
+## Creación de un ImageView
 
 
 El constructor de la clase ImageView necesita una instancia de un javafx.scene.image.Image como parámetro. 
@@ -19,7 +19,7 @@ En segundo lugar se crea una instancia de la imagen, pasando el FileInputStream 
 
 En tercer lugar se crea una instancia ImageView, pasando la instancia imagen como parámetro al constructor ImageView.
 
-##La adición de un ImageView al escenario gráfico
+## La adición de un ImageView al escenario gráfico
 
 Para hacer el ImageViewl visible debe añadirlo al escenario gráfico. Esto significa añadir a un objeto de la escena. Desde ImageView no es una subclase de javafx.scene.Parent que no se puede añadir directamente a la escena grahp. Debe ser anidado dentro de otro componente, por ejemplo un componente de diseño.
 
