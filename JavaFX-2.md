@@ -1,4 +1,4 @@
-###Controles
+### Controles
 
 Los Controles JavaFX JavaFX son componentes que proporcionan algún tipo de funcionalidad dentro de una aplicación JavaFX. Por ejemplo, un botón, botón de radio, Tabla, una vista de árbol, etc. checkBox, etc...
 
