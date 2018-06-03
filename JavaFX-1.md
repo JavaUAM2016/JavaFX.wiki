@@ -1,4 +1,4 @@
-##Clonar el repositorio
+## Clonar el repositorio
 
 Si quieres correr los ejemplos en tu equipo, clona este repositorio, analiza el codigo a la par que lees esta wiki, corre los ejemplos y haz  los cambios que desees
 
@@ -17,7 +17,7 @@ Listo!!
 
 ![](https://snag.gy/7CuQ0b.jpg)
 
-###La clase de aplicaciones JavaFX
+### La clase de aplicaciones JavaFX
 
 Una aplicación JavaFX necesita una clase que lo lance primero. 
 
@@ -35,7 +35,7 @@ public class MyFxApp extends Application {
 }
 ```
 
-###Implementing start()
+### Implementing start()
 
 Todas las subclases de JavaFXApplication deben implementar el metodo abstracto start() de la clase Application
 
@@ -71,7 +71,7 @@ Si usted no llama show () en el objeto *stage*, no sera visible. no se abre ning
 
 ![](http://tutorials.jenkov.com/images/java-javafx/your-first-javafx-application-1.png)
 
-###Adding a main() Method
+### Adding a main() Method
 
 En realidad se puede iniciar una aplicación JavaFX sin un método main(). 
 
@@ -115,17 +115,17 @@ Aquí está una captura de pantalla de la ventana que se abre como resultado de 
 
 
 
-###Agregando un escenario
+### Agregando un escenario
 
 Los ejemplos anteriores JavaFX sólo abre una ventana, pero nada se muestran dentro de esta ventana. Para mostrar algo dentro de la ventana de aplicación JavaFX debe agregar una escenario (**Scene**) al objeto Stage. Esto se realiza en el interior del método start ().
 
 Todos los componentes que se muestran dentro de una aplicación JavaFX debe estar ubicado dentro de una escena. Los nombres de "stage" y "Scene" (Escenario y escena) se inspiran en un teatro. 
 
-###Escena
+### Escena
 
 Un Stage puede mostrar varias *scenes*, al igual que en una obra de teatro. Del mismo modo, un juego de ordenador podría tener una escena de menú, una escena de juego, un juego sobre la escena, una escena de alto puntaje etc.
 
-###Escenografia
+### Escenografia
 
 Todos los componentes visuales (controles, diseños, etc.) deben estar conectados a una escena a visualizar, y esa escena deben estar unidos a un escenario para toda la escena para ser visible. 
 
